@@ -68,6 +68,7 @@ A curated collection of **free and open-source resources** for learning and buil
 | [reworkd/AgentGPT](https://github.com/reworkd/AgentGPT) | Visual, no-code AI agent builder — create and run agents through web UI without coding |
 | [aiwaves-cn/agents](https://github.com/aiwaves-cn/agents) | AgentVerse — platform for multi-agent systems, simulations, and research environments |
 | [xlang-ai/Open-Agents](https://github.com/xlang-ai/Open-Agents) | Open-source platform for collaborative agent development with modular architecture |
+| [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com) | Free clinical reference hub and zero-auth read-only Remote MCP server (`https://healthvietnam.com/mcp`, 12 tools) providing 60 browser-private health calculators (60/60 via MCP), 52 evidence-based medical quizzes across 28 specialties, 134,700+ Vietnam medical and 5,900+ BHYT facilities, 5 installable `SKILL.md` clinical/nutrition skills, localized Methodology Centers, and a 15-language directory (educational reference only; never send PHI). |
 
 ---
 
